@@ -1,0 +1,18 @@
+# Secrets -- never commit your real token
+.env
+
+# Local data (SQLite db + Chroma vector store) -- regenerated automatically on run
+data/
+
+# Python virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
